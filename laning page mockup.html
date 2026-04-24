@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noor Esthétique | Complimentary Sample Kit</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@1,400;1,500&family=Montserrat:wght@300;400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #EBEBEB;
+            font-family: 'Montserrat', sans-serif;
+            color: #2D2C2A;
+        }
+
+        /* ── HEADER ── */
+        .header {
+            background-color: #EBEBEB;
+            padding: 40px 20px 32px;
+            text-align: center;
+            border-bottom: 1px solid #C7C2BC;
+        }
+
+        .noor-wordmark {
+            font-family: 'Bodoni Moda', serif;
+            font-style: italic;
+            font-weight: 400;
+            font-size: 96px;
+            color: #2D2C2A;
+            line-height: 1;
+            letter-spacing: 2px;
+        }
+
+        .noor-sub-top {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 400;
+            font-size: 12px;
+            letter-spacing: 8px;
+            color: #2D2C2A;
+            margin-top: 12px;
+            text-transform: uppercase;
+        }
+
+        .noor-sub-bottom {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 300;
+            font-size: 11px;
+            letter-spacing: 6px;
+            color: #2D2C2A;
+            margin-top: 6px;
+            text-transform: uppercase;
+        }
+
+        .noor-divider {
+            width: 40px;
+            height: 1px;
+            background-color: #7C806F;
+            margin: 18px auto;
+        }
+
+        .age-recode {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 24px;
+            letter-spacing: 8px;
+            color: #7C806F;
+        }
+
+        /* ── HERO ── */
+        .hero {
+            background-color: #2D2C2A;
+            padding: 70px 24px;
+            text-align: center;
+        }
+
+        .hero-eyebrow {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 400;
+            font-size: 11px;
+            letter-spacing: 6px;
+            color: #7C806F;
+            text-transform: uppercase;
+            margin-bottom: 24px;
+        }
+
+        .hero h1 {
+            font-family: 'Bodoni Moda', serif;
+            font-style: italic;
+            font-weight: 400;
+            font-size: 46px;
+            color: #EBEBEB;
+            line-height: 1.3;
+            max-width: 600px;
+            margin: 0 auto 24px;
+        }
+
+        .hero-sub {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 300;
+            font-size: 12px;
+            letter-spacing: 4px;
+            color: #C7C2BC;
+            text-transform: uppercase;
+        }
+
+        /* ── PRODUCTS ── */
+        .products {
+            background-color: #EBEBEB;
+            padding: 70px 24px;
+            text-align: center;
+        }
+
+        .section-label {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 400;
+            font-size: 11px;
+            letter-spacing: 6px;
+            text-transform: uppercase;
+            color: #7C806F;
+            margin-bottom: 10px;
+        }
+
+        .section-title {
+            font-family: 'Bodoni Moda', serif;
+            font-style: italic;
+            font-weight: 400;
+            font-size: 36px;
+            color: #2D2C2A;
+            margin-bottom: 12px;
+        }
+
+        .section-sub {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 300;
+            font-size: 11px;
+            letter-spacing: 4px;
+            color: #A78C79;
+            text-transform: uppercase;
+            margin-bottom: 52px;
+        }
+
+        .product-grid {
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            flex-wrap: wrap;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .product-card {
+            background-color: #fff;
+            border: 1px solid #C7C2BC;
+            padding: 40px 28px 32px;
+            width: 260px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .product-card:hover {
+            border-color: #7C806F;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+            transform: translateY(-2px);
+        }
+
+        .product-img {
+            width: 100px;
+            height: 130px;
+            background-color: #EBEBEB;
+            border: 1px dashed #C7C2BC;
+            margin: 0 auto 28px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 9px;
+            letter-spacing: 2px;
+            color: #A78C79;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 300;
+        }
+
+        .product-name-lockup {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 12px;
+        }
+
+        .re-badge {
+            background-color: #7C806F;
+            color: #EBEBEB;
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 16px;
+            letter-spacing: 2px;
+            padding: 6px 10px;
+            display: inline-block;
+            line-height: 1;
+        }
+
+        .product-name-text {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 22px;
+            letter-spacing: 3px;
+            color: #2D2C2A;
+        }
+
+        .product-name-text sup {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 9px;
+            font-weight: 400;
+        }
+
+        .product-tag {
+            font-family: 'Bodoni Moda', serif;
+            font-style: italic;
+            font-size: 15px;
+            color: #7C806F;
+            margin-bottom: 16px;
+        }
+
+        .product-divider {
+            width: 28px;
+            height: 1px;
+            background-color: #C7C2BC;
+            margin: 0 auto 16px;
+        }
+
+        .product-desc {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 300;
+            font-size: 11px;
+            color: #2D2C2A;
+            line-height: 1.9;
+        }
+
+        .product-contains {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 300;
+            font-size: 9px;
+            color: #A78C79;
+            letter-spacing: 1px;
+            margin-top: 12px;
+            line-height: 1.8;
+        }
+
+        /* ── FORM SECTION ── */
+        .form-section {
+            background-color: #2D2C2A;
+            padding: 80px 24px;
+            text-align: center;
+        }
+
+        .form-section .section-label {
+            color: #7C806F;
+            margin-bottom: 10px;
+        }
+
+        .form-section .section-title {
+            color: #EBEBEB;
+            margin-bottom: 12px;
+        }
+
+        .form-intro {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 300;
+            font-size: 12px;
+            letter-spacing: 2px;
+            color: #C7C2BC;
+            margin-bottom: 48px;
+            line-height: 2;
+        }
+
+        .form-container {
+            max-width: 480px;
+            margin: 0 auto;
+            text-align: left;
+        }
+
+        .form-group {
+            margin-bottom: 28px;
+        }
+
+        .form-group label {
+            display: block;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 400;
+            font-size: 10px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: #7C806F;
+            margin-bottom: 10px;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 14px 0px;
+            background-color: transparent;
+            border: none;
+            border-bottom: 1px solid #7C806F;
+            color: #EBEBEB;
+            font-size: 14px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 300;
+            letter-spacing: 1px;
+            outline: none;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input:focus {
+            border-bottom-color: #EBEBEB;
+        }
+
+        .form-group input::placeholder {
+            color: #7C806F;
+            font-size: 12px;
+        }
+
+        .form-row {
+            display: flex;
+            gap: 24px;
+        }
+
+        .form-row .form-group {
+            flex: 1;
+        }
+
+        /* ── HEALTH GOAL PILLS ── */
+        .pill-label {
+            display: block;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 400;
+            font-size: 10px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: #7C806F;
+            margin-bottom: 18px;
+        }
+
+        .pill-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .pill-option {
+            display: none;
+        }
+
+        .pill-option + label {
+            padding: 11px 18px;
+            border: 1px solid #7C806F;
+            color: #EBEBEB;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 300;
+            font-size: 11px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .pill-option:checked + label {
+            background-color: #7C806F;
+            color: #EBEBEB;
+        }
+
+        .pill-option + label:hover {
+            background-color: #7C806F;
+            color: #EBEBEB;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 20px;
+            background-color: #7C806F;
+            color: #EBEBEB;
+            border: none;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 500;
+            font-size: 12px;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+            cursor: pointer;
+            margin-top: 36px;
+            transition: background-color 0.3s ease;
+        }
+
+        .submit-btn:hover {
+            background-color: #A78C79;
+        }
+
+        /* ── THANK YOU SCREEN ── */
+        .thank-you {
+            display: none;
+            background-color: #2D2C2A;
+            min-height: 100vh;
+            text-align: center;
+            padding: 80px 24px;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .thank-you.active {
+            display: flex;
+        }
+
+        .ty-noor {
+            font-family: 'Bodoni Moda', serif;
+            font-style: italic;
+            font-weight: 400;
+            font-size: 80px;
+            color: #EBEBEB;
+            line-height: 1;
+            margin-bottom: 8px;
+        }
+
+        .ty-noor-sub-top {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 400;
+            font-size: 11px;
+            letter-spacing: 8px;
+            color: #C7C2BC;
+            text-transform: uppercase;
+            margin-top: 10px;
+        }
+
+        .ty-noor-sub-bottom {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 300;
+            font-size: 10px;
+            letter-spacing: 6px;
+            color: #C7C2BC;
+            text-transform: uppercase;
+            margin-top: 6px;
+            margin-bottom: 36px;
+        }
+
+        .checkmark {
+            width: 64px;
+            height: 64px;
+            border: 1px solid #7C806F;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 28px;
+            font-size: 24px;
+            color: #7C806F;
+        }
+
+        .thank-you h2 {
+            font-family: 'Bodoni Moda', serif;
+            font-style: italic;
+            font-weight: 400;
+            font-size: 42px;
+            color: #EBEBEB;
+            margin-bottom: 14px;
+        }
+
+        .show-screen {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 400;
+            font-size: 11px;
+            letter-spacing: 4px;
+            color: #7C806F;
+            text-transform: uppercase;
+            margin-bottom: 44px;
+        }
+
+        .thank-you-box {
+            border: 1px solid #7C806F;
+            padding: 36px 48px;
+            max-width: 380px;
+            margin: 0 auto 44px;
+        }
+
+        .thank-you-box p {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 300;
+            font-size: 12px;
+            letter-spacing: 2px;
+            color: #C7C2BC;
+            line-height: 2.4;
+            text-transform: uppercase;
+        }
+
+        .thank-you-box p span {
+            color: #EBEBEB;
+            font-weight: 500;
+        }
+
+        .thank-you-links {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .ty-link {
+            padding: 16px 32px;
+            border: 1px solid #7C806F;
+            color: #7C806F;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 300;
+            font-size: 10px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .ty-link:hover {
+            background-color: #7C806F;
+            color: #EBEBEB;
+        }
+
+        .ty-link.primary {
+            background-color: #7C806F;
+            color: #EBEBEB;
+        }
+
+        .ty-link.primary:hover {
+            background-color: #A78C79;
+            border-color: #A78C79;
+        }
+
+        /* ── DISCLAIMER ── */
+        .disclaimer {
+            background-color: #C7C2BC;
+            padding: 28px 40px;
+            text-align: center;
+        }
+
+        .disclaimer p {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 300;
+            font-size: 10px;
+            color: #2D2C2A;
+            letter-spacing: 1px;
+            line-height: 2.2;
+            max-width: 640px;
+            margin: 0 auto;
+        }
+
+        /* ── FOOTER ── */
+        .footer {
+            background-color: #2D2C2A;
+            padding: 28px;
+            text-align: center;
+            border-top: 1px solid #7C806F;
+        }
+
+        .footer p {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 300;
+            font-size: 10px;
+            color: #7C806F;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+        }
+
+        /* ── MOBILE ── */
+        @media (max-width: 640px) {
+            .noor-wordmark { font-size: 72px; }
+            .hero h1 { font-size: 32px; }
+            .section-title { font-size: 28px; }
+            .product-grid {
+                flex-direction: column;
+                align-items: center;
+            }
+            .form-row {
+                flex-direction: column;
+                gap: 0;
+            }
+            .thank-you-box {
+                padding: 28px 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- MAIN PAGE -->
+    <div id="main-page">
+
+        <!-- HEADER -->
+        <div class="header">
+            <div class="noor-wordmark">noor</div>
+            <div class="noor-sub-top">Esthétique</div>
+            <div class="noor-sub-bottom">Wellness &amp; Longevity</div>
+            <div class="noor-divider"></div>
+            <div class="age-recode">AGE | RECODE ®</div>
+        </div>
+
+        <!-- HERO -->
+        <div class="hero">
+            <div class="hero-eyebrow">Exclusive Complimentary Offer</div>
+            <h1>Your AGE RECODE® Sample Kit is Waiting.</h1>
+            <div class="hero-sub">3 Physician Curated Peptide Samples Complimentary for All Guests</div>
+        </div>
+
+        <!-- WHAT'S INSIDE -->
+        <div class="products">
+            <div class="section-label">What Is Inside Your Kit</div>
+            <div class="section-title">The AGE | RECODE® Collection</div>
+            <div class="section-sub">3 Mini Samples · 1 Complete Protocol</div>
+            <div class="product-grid">
+
+                <!-- RE VIVE -->
+                <div class="product-card">
+                    <div class="product-img">[ RE VIVE™ BOTTLE ]</div>
+                    <div class="product-name-lockup">
+                        <span class="re-badge">RE</span>
+                        <span class="product-name-text">VIVE<sup>™</sup></span>
+                    </div>
+                    <div class="product-tag">Energy & Metabolism</div>
+                    <div class="product-divider"></div>
+                    <div class="product-desc">Cellular energy, metabolic
+                    and endurance support</div>
+                    <div class="product-contains">NAD+ · SLU-PP · 5-Amino-1MQ</div>
+                </div>
+
+                <!-- RE BALANCE -->
+                <div class="product-card">
+                    <div class="product-img">[ RE BALANCE™ BOTTLE ]</div>
+                    <div class="product-name-lockup">
+                        <span class="re-badge">RE</span>
+                        <span class="product-name-text">BALANCE<sup>™</sup></span>
+                    </div>
+                    <div class="product-tag">Brain Health & Stress</div>
+                    <div class="product-divider"></div>
+                    <div class="product-desc">Neuroprotection, cognitive
+                    resilience and antioxidants</div>
+                    <div class="product-contains">Glutathione · Anserine · Cerluten+</div>
+                </div>
+
+                <!-- RE COVER -->
+                <div class="product-card">
+                    <div class="product-img">[ RE COVER™ BOTTLE ]</div>
+                    <div class="product-name-lockup">
+                        <span class="re-badge">RE</span>
+                        <span class="product-name-text">COVER<sup>™</sup></span>
+                    </div>
+                    <div class="product-tag">Repair & Recovery</div>
+                    <div class="product-divider"></div>
+                    <div class="product-desc">Cellular repair, inflammation
+                    support and antioxidants</div>
+                    <div class="product-contains">BPC-157 · GHK-Cu · Carnosine</div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- FORM -->
+        <div class="form-section">
+            <div class="section-label">Claim Your Kit</div>
+            <div class="section-title">Register to Receive Your Sample Kit</div>
+            <div class="form-intro">
+                Complete the form below and show your<br>
+                confirmation screen to a Noor team member
+            </div>
+
+            <div class="form-container">
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>First Name</label>
+                        <input type="text" placeholder="First name" />
+                    </div>
+                    <div class="form-group">
+                        <label>Last Name</label>
+                        <input type="text" placeholder="Last name" />
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" placeholder="Your phone number" />
+                </div>
+
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="Your email address" />
+                </div>
+
+                <!-- HEALTH GOAL PILLS -->
+                <div class="form-group">
+                    <span class="pill-label">Primary Health Goal</span>
+                    <div class="pill-grid">
+
+                        <input type="radio" name="health_goal" id="goal-energy" value="energy" class="pill-option">
+                        <label for="goal-energy">Energy</label>
+
+                        <input type="radio" name="health_goal" id="goal-weightloss" value="weightloss" class="pill-option">
+                        <label for="goal-weightloss">Weight Loss</label>
+
+                        <input type="radio" name="health_goal" id="goal-brain" value="brain" class="pill-option">
+                        <label for="goal-brain">Brain Health</label>
+
+                        <input type="radio" name="health_goal" id="goal-recovery" value="recovery" class="pill-option">
+                        <label for="goal-recovery">Recovery</label>
+
+                        <input type="radio" name="health_goal" id="goal-sleep" value="sleep" class="pill-option">
+                        <label for="goal-sleep">Sleep and Stress</label>
+
+                        <input type="radio" name="health_goal" id="goal-antiaging" value="antiaging" class="pill-option">
+                        <label for="goal-antiaging">Anti Aging</label>
+
+                        <input type="radio" name="health_goal" id="goal-inflammation" value="inflammation" class="pill-option">
+                        <label for="goal-inflammation">Inflammation</label>
+
+                        <input type="radio" name="health_goal" id="goal-joint" value="joint" class="pill-option">
+                        <label for="goal-joint">Joint and Movement</label>
+
+                    </div>
+                </div>
+
+                <button class="submit-btn" onclick="showThankYou()">Claim My Sample Kit</button>
+
+            </div>
+        </div>
+
+        <!-- DISCLAIMER -->
+        <div class="disclaimer">
+            <p>
+                These statements have not been evaluated by the Food and Drug Administration.
+                These products are not intended to diagnose, treat, cure, or prevent any disease.
+                Individual results may vary. Complimentary sample kit available while supplies last
+                and subject to eligibility. By submitting this form you agree to be contacted
+                by a Noor Esthétique representative regarding your sample and wellness journey.
+            </p>
+        </div>
+
+        <!-- FOOTER -->
+        <div class="footer">
+            <p>Noor Esthétique &nbsp;·&nbsp; Wellness & Longevity &nbsp;·&nbsp; All Rights Reserved</p>
+        </div>
+
+    </div>
+
+    <!-- THANK YOU SCREEN -->
+    <div class="thank-you" id="thank-you-screen">
+        <div class="ty-noor">noor</div>
+        <div class="ty-noor-sub-top">Esthétique</div>
+        <div class="ty-noor-sub-bottom">Wellness &amp; Longevity</div>
+        <div class="checkmark">✓</div>
+        <h2>You're All Set.</h2>
+        <div class="show-screen">Show this screen to receive your sample kit</div>
+        <div class="thank-you-box">
+            <p>
+                Your complimentary<br>
+                <span>AGE | RECODE®</span><br>
+                3 part sample kit is ready.<br><br>
+                Please show this screen to a<br>
+                <span>Noor team member</span><br>
+                to claim your kit.
+            </p>
+        </div>
+        <div class="thank-you-links">
+            <a href="https://www.glowwithnoor.com/" class="ty-link" target="_blank">Visit Our Website</a>
+            <a href="https://partner.pabau.com/online-bookings/noor-esthetique-and-wellness-center?groupCategory=0" class="ty-link primary" target="_blank">Book a Consultation</a>
+        </div>
+    </div>
+
+    <script>
+        function showThankYou() {
+            document.getElementById('main-page').style.display = 'none';
+            document.getElementById('thank-you-screen').classList.add('active');
+            window.scrollTo(0, 0);
+        }
+    </script>
+
+</body>
+</html>
